@@ -1,0 +1,31 @@
+name: Lumina
+options:
+  bundleIdPrefix: app.lumina
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    INFOPLIST_KEY_CFBundleDisplayName: Lumina
+    INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+    INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+    INFOPLIST_KEY_NSFileProtectionComplete: "YES"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  Lumina:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/Lumina
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.lumina.mobile
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIFileSharingEnabled: NO
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: NO
+        SWIFT_EMIT_LOC_STRINGS: YES
